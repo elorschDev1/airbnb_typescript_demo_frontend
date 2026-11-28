@@ -1,0 +1,193 @@
+*{
+  box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding:0
+}
+
+ .hero {
+      height: 100vh;
+      min-height: 700px;
+      background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.45)),
+                  url('/kenyaHeroImage.png') center/cover no-repeat;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero-content {
+      max-width: 900px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 6vw, 4.5rem);
+      margin-bottom: 1rem;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    .hero p {
+      font-size: 1.4rem;
+      margin-bottom: 2.5rem;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    }
+
+
+     .cta-btn {
+      background: var(--primary);
+      color: white;
+      padding: 16px 40px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      box-shadow: 0 8px 30px rgba(255,56,92,0.35);
+    }
+
+    .cta-btn:hover {
+      background: #e0314f;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(255,56,92,0.45);
+    }
+
+
+  @media screen and (min-width:768px){
+    #amenitiesForm{
+      display:grid;
+      grid-template-columns:auto auto auto;
+      row-gap:25px;
+      column-gap:6px;
+    }
+
+    #amenitiesForm h3{
+      grid-column:1/span 3;
+    }
+
+    #propertyOverviewSection{
+      display:grid;
+      grid-template-columns: 200px 800px;
+      gap:35px;
+      padding:15px;
+    }
+
+    #propertyOverviewBrand{
+      font-size:20px;
+    }
+
+    #propertyOverviewList li{
+      margin-bottom:20px;
+    }
+
+    #propertyOverviewList i{
+      margin-right:15px;
+    }
+
+    #galleryAndInfoSection{
+      display:grid;
+      grid-template-columns:250px 650px;
+      gap:25px;
+      padding:12px;
+    }
+
+   #houseInformationSection,#reviewAndPricingSection{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    padding:8px;
+    gap:8px;
+   }
+
+   #propertyOverviewEditButton{
+
+    width:125px;
+   }
+
+
+   
+
+
+
+    #statCardsSection{
+      display:grid;
+      grid-template-columns: repeat(4,1fr);
+      padding:12px;
+      gap:25px;
+    }
+
+    #tabNavigations{
+      display:grid;
+      grid-template-columns: repeat(4,1fr);
+      padding:8px;
+      gap:10px;
+    }
+
+    #propertyMapAndDetailsSection{
+      display:grid;
+      grid-template-columns: repeat(2,3fr);
+      gap:25px;
+      padding:15px;
+    }
+
+
+    #houseInformationSection i,#iconLocation{
+      margin-right:10px;
+    }
+
+    #amenityList{
+      display:grid;
+      grid-template-columns: repeat(2,1fr);
+      padding:5px;
+      column-gap:8px;
+      row-gap:10px;
+    }
+
+    #propertyOverviewBrand{
+      font-size:15px;
+      font-weight: 800;
+    }
+
+    .statsReviewSection{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:25px;
+      padding:15px;
+    }
+
+    .progressIndicatorSection{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:10px;
+      padding:12px;
+    }
+
+   
+    #reviewsMessageIcon{
+      font-size: 24px;
+    }
+
+    #totalRecordedReviews{
+      font-size:26px;
+    }
+
+    #clientReviewAverageRatingData{
+      font-size: 26px;
+    }
+
+    .maxTotalRatingScale{
+      font-size:23px;
+      margin-top:5px;
+    }
+
+  
+
+
+  }
+
+  .sideBar{
+
+    padding:15px;
+  }
